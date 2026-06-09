@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>嬰幼兒服飾 — US FBA / AWD 出貨指引</title>
+<style>
+  :root{
+    --navy:#232f3e; --navy2:#37475a; --orange:#ff9900; --orange-d:#e88b00;
+    --ink:#16191f; --muted:#5a6573; --line:#e3e6ea; --bg:#f6f7f9;
+    --green:#067d62; --green-bg:#e6f4f1; --red:#b12704; --red-bg:#fdecea;
+    --amber:#8a6d00; --amber-bg:#fff7e0; --blue:#0066c0; --blue-bg:#e9f2fb;
+  }
+  *{box-sizing:border-box;-webkit-print-color-adjust:exact !important;print-color-adjust:exact !important}
+  @media print{
+    body{background:#fff}
+    .wrap{box-shadow:none;max-width:100%}
+    h2{break-after:avoid}
+    .steps>li,.callout,table,.two>div,.scenario{break-inside:avoid}
+    a{color:var(--blue) !important}
+  }
+  body{margin:0;font-family:"Segoe UI","PingFang TC","Microsoft JhengHei",sans-serif;
+       color:var(--ink);background:var(--bg);line-height:1.7;font-size:16px}
+  .wrap{max-width:980px;margin:0 auto;background:#fff;box-shadow:0 1px 30px rgba(0,0,0,.06)}
+
+  /* hero */
+  header.hero{position:relative;color:#fff;background:var(--navy)}
+  header.hero img{width:100%;height:300px;object-fit:cover;display:block;opacity:.55}
+  header.hero .ov{position:absolute;inset:0;display:flex;flex-direction:column;
+       justify-content:center;padding:0 48px;
+       background:linear-gradient(90deg,rgba(35,47,62,.92),rgba(35,47,62,.45))}
+  header.hero .tag{display:inline-block;background:var(--orange);color:var(--navy);
+       font-weight:700;font-size:13px;padding:4px 12px;border-radius:20px;width:fit-content;
+       letter-spacing:.5px;margin-bottom:14px}
+  header.hero h1{margin:0;font-size:32px;line-height:1.25;text-shadow:0 2px 8px rgba(0,0,0,.3)}
+  header.hero p{margin:10px 0 0;font-size:16px;max-width:640px;color:#e8eaed}
+
+  main{padding:36px 48px 60px}
+  h2{font-size:23px;margin:46px 0 16px;padding-bottom:10px;border-bottom:3px solid var(--orange);
+     display:flex;align-items:center;gap:12px}
+  h2 .n{background:var(--navy);color:#fff;font-size:15px;width:30px;height:30px;border-radius:50%;
+     display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto}
+  h3{font-size:18px;margin:26px 0 10px;color:var(--navy)}
+  h4{font-size:15px;margin:16px 0 6px}
+  code{background:#eef1f4;border:1px solid var(--line);border-radius:4px;padding:1px 5px;font-size:13px}
+  .lbl{display:inline-block;font-size:11.5px;font-weight:700;padding:2px 8px;border-radius:11px;white-space:nowrap}
+  .lbl-pub{background:var(--green-bg);color:var(--green);border:1px solid #b6ddd3}
+  .lbl-log{background:var(--amber-bg);color:var(--amber);border:1px solid #e6d27a}
+  p{margin:10px 0}
+  a{color:var(--blue);text-decoration:none}
+  img.fig{width:100%;border-radius:10px;border:1px solid var(--line);margin:14px 0 6px}
+  .cap{font-size:13px;color:var(--muted);text-align:center;margin:0 0 8px}
+
+  /* scenario box */
+  .scenario{background:var(--navy);color:#fff;border-radius:12px;padding:22px 26px;margin:22px 0}
+  .scenario h3{color:var(--orange);margin-top:0}
+  .scenario ul{margin:8px 0 0;padding-left:20px}
+  .scenario li{margin:6px 0}
+
+  /* steps */
+  .steps{counter-reset:s;margin:18px 0;padding:0;list-style:none}
+  .steps>li{position:relative;padding:16px 18px 16px 64px;background:#fff;border:1px solid var(--line);
+     border-radius:10px;margin:12px 0}
+  .steps>li::before{counter-increment:s;content:counter(s);position:absolute;left:16px;top:16px;
+     width:34px;height:34px;background:var(--orange);color:var(--navy);font-weight:700;border-radius:50%;
+     display:flex;align-items:center;justify-content:center;font-size:16px}
+  .steps>li b{color:var(--navy)}
+
+  table{width:100%;border-collapse:collapse;margin:16px 0;font-size:14.5px}
+  th,td{border:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top}
+  th{background:var(--navy);color:#fff;font-weight:600}
+  tr:nth-child(even) td{background:#fafbfc}
+  .yes{color:var(--green);font-weight:700}
+  .no{color:var(--red);font-weight:700}
+
+  .callout{border-radius:10px;padding:14px 18px;margin:16px 0;border-left:5px solid}
+  .callout .h{font-weight:700;margin-bottom:4px}
+  .c-green{background:var(--green-bg);border-color:var(--green)}
+  .c-red{background:var(--red-bg);border-color:var(--red)}
+  .c-amber{background:var(--amber-bg);border-color:var(--amber)}
+  .c-blue{background:var(--blue-bg);border-color:var(--blue)}
+
+  .two{display:flex;gap:18px;flex-wrap:wrap;margin:16px 0}
+  .two>div{flex:1 1 280px;border:1px solid var(--line);border-radius:10px;padding:16px 18px;background:#fff}
+  .two h3{margin-top:0}
+
+  .chk{list-style:none;padding:0;margin:12px 0}
+  .chk li{padding:8px 0 8px 30px;position:relative;border-bottom:1px dashed var(--line)}
+  .chk li::before{content:"☐";position:absolute;left:0;top:7px;color:var(--orange);font-size:18px;font-weight:700}
+
+  .pill{display:inline-block;font-size:12px;font-weight:700;padding:2px 9px;border-radius:12px;
+     background:var(--orange);color:var(--navy);margin-left:8px;vertical-align:middle}
+
+  footer{background:var(--navy);color:#cfd6df;padding:26px 48px;font-size:13px;line-height:1.6}
+  footer b{color:#fff}
+  .src{font-size:12.5px;color:var(--muted);background:#fafbfc;border:1px dashed var(--line);
+     border-radius:8px;padding:12px 16px;margin-top:8px}
+  .toc{background:#fafbfc;border:1px solid var(--line);border-radius:10px;padding:16px 22px;margin:8px 0 0}
+  .toc ol{margin:6px 0;padding-left:20px}
+  .toc a{color:var(--navy)}
+  @media(max-width:600px){main{padding:24px 20px 40px}header.hero .ov{padding:0 22px}header.hero h1{font-size:24px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <img src="images/hero-flow.jpg" alt="工廠到倉到買家的供應鏈流程">
+  <div class="ov">
+    <span class="tag">嬰幼兒服飾出貨指引 · 2026</span>
+    <h1>嬰幼兒服飾 — 美國 FBA / AWD 出貨完整指引</h1>
+    <p>嬰幼兒服飾自工廠出貨，經 Amazon 倉儲（AWD）與配送中心（FBA），送達美國買家手中。本指引整理 Seller Central 官方規則，含嬰幼兒服飾專屬合規與棧板（pallet）出貨重點。</p>
+  </div>
+</header>
+
+<main>
+
+  <div class="toc">
+    <b>本指引涵蓋</b>
+    <ol>
+      <li><a href="#bg">先搞懂：AWD 與 FBA 是什麼、差在哪</a></li>
+      <li><a href="#decide">你該選 AWD 還是直接 FBA？</a></li>
+      <li><a href="#prep">出貨前準備：兒童衣物的包裝與標籤</a></li>
+      <li><a href="#compliance">嬰幼兒服飾專屬合規（上架前必做）</a></li>
+      <li><a href="#peak">FBA 旺季入倉 6 大黃金法則</a></li>
+      <li><a href="#flow">整體出貨流程與分工</a></li>
+      <li><a href="#factory">出貨前檢查清單</a></li>
+      <li><a href="#links">Seller Central Help Page 連結</a></li>
+    </ol>
+  </div>
+
+  <!-- 1 -->
+  <h2 id="bg"><span class="n">1</span>先搞懂：AWD 與 FBA 是什麼</h2>
+  <p>兩者都是 Amazon 的倉，但角色完全不同。簡單記：<b>AWD 是上游「囤貨倉」，FBA 是下游「出貨倉」</b>。買家下單時，<b>只有 FBA 能直接出貨給買家</b>；AWD 不直接面對買家，它的工作是把大批庫存自動補（auto-replenish）到 FBA。</p>
+
+  <div class="two">
+    <div>
+      <img class="fig" src="images/awd-warehouse.jpg" alt="AWD 大型囤貨倉">
+      <h3>AWD（Amazon Warehousing &amp; Distribution）</h3>
+      <p>上游 <b>bulk 倉</b>。以 <b>pallet / box 大批</b>入倉，旺季不漲價，適合大量備貨。會自動補貨到 FBA。</p>
+    </div>
+    <div>
+      <img class="fig" src="images/fba-center.jpg" alt="FBA 配送中心">
+      <h3>FBA（Fulfillment by Amazon）</h3>
+      <p>下游 <b>出貨倉</b>。以 <b>carton 小批</b>入倉，接到買家訂單後由 Amazon 揀貨、包裝、配送、客服、退貨。商品享 Prime。</p>
+    </div>
+  </div>
+
+  <table>
+    <tr><th></th><th>AWD（囤貨倉）</th><th>FBA（出貨倉）</th></tr>
+    <tr><td>直接出貨給買家</td><td class="no">✗ 不行</td><td class="yes">✓ 可以</td></tr>
+    <tr><td>入倉單位</td><td>Pallet / Box（大批）</td><td>Carton（小批）</td></tr>
+    <tr><td>主要用途</td><td>大量囤貨 + 自動補到 FBA</td><td>接單後出貨</td></tr>
+    <tr><td>旺季倉儲費（東岸/cuft/月）</td><td>$0.48（<b>不漲</b>）</td><td class="no">$2.40（旺季 ×3+）</td></tr>
+    <tr><td>計費方式</td><td>Storage + Processing(每box) + Transport</td><td>Storage + Fulfillment(每訂單)</td></tr>
+  </table>
+
+  <div class="callout c-blue">
+    <div class="h">新賣家最常見的路徑</div>
+    大批貨先進 <b>AWD</b> 囤著（尤其旺季前），Amazon 再依銷售自動補小批到 <b>FBA</b> 出貨給買家。量少或要立刻開賣，就直接進 FBA。
+  </div>
+
+  <!-- 2 -->
+  <h2 id="decide"><span class="n">2</span>你該選 AWD 還是直接 FBA？</h2>
+  <p>一句話：<b>大量備貨、慢動賣、旺季前補貨 → AWD</b>；<b>立刻開賣、SKU 少、銷售穩定 → 直接 FBA</b>。<b>走哪一條由品牌決定</b>並隨每批訂單告知工廠。無論走哪一條，<b>工廠的包裝與貼標規格都相同（見第 3 節）</b>，差別只在目的地與裝箱單位。</p>
+
+  <table>
+    <tr><th>你的情況</th><th>建議</th><th>原因</th></tr>
+    <tr><td>剛開賣、要先把 listing 衝起來</td><td><b>直接 FBA</b></td><td>立即可售、SKU 少時 AWD 入倉門檻不划算</td></tr>
+    <tr><td>旺季（10–12 月）前大量備貨</td><td><b>AWD</b></td><td>AWD 旺季不漲價，FBA 旺季倉儲費 ×3</td></tr>
+    <tr><td>某款慢動賣（月銷 &lt; 入倉量一半）</td><td><b>AWD</b></td><td>避開 FBA 長期倉儲附加費</td></tr>
+    <tr><td>銷售穩定、補貨頻繁</td><td><b>直接 FBA</b></td><td>省下 AWD 的 processing + transport 雙重費用</td></tr>
+  </table>
+
+  <div class="callout c-green">
+    <div class="h">兒童衣物的隱藏優勢 👶</div>
+    服飾類（Apparel / Shoes / Bags / Jewelry / Watches）在 <b>aged inventory（庫齡）181–270 天區間天然豁免</b>庫齡附加費，<u>不需要</u>滿足任何 AWD 補貨比例條件。對備貨童裝來說，這 90 天緩衝讓你旺季前提早囤貨更安心。（271 天後恢復正常分層。）
+  </div>
+
+  <!-- 3 -->
+  <h2 id="prep"><span class="n">3</span>出貨前準備：嬰幼兒服飾的包裝與標籤</h2>
+
+  <p>這是<b>送貨進倉前每一件商品都要做對</b>的硬規定，做錯會被拒收或產生整理費。以下是 Amazon 商品包裝需求中與「嬰幼兒服飾 / 貼身衣物」直接相關的條款。</p>
+
+  <h3>① 防窒息：Poly Bag 警告 <span class="pill">兒童衣物最關鍵</span></h3>
+  <img class="fig" src="images/polybag.jpg" alt="童裝裝入透明密封袋並貼上警告標籤">
+  <p class="cap">▲ 童裝裝入透明 poly bag，開口 ≥ 5 吋者須印或貼上窒息警告（suffocation warning）</p>
+  <ul>
+    <li><b>開口攤平 ≥ 5 吋</b>的塑膠袋，必須印上或貼上<b>窒息警告（suffocation warning）</b>。</li>
+    <li>袋子必須<b>完全密封</b>，且<b>條碼（FNSKU）要能從袋外掃描</b>。</li>
+    <li>童裝幾乎都用 poly bag 出貨，這條等同必做。</li>
+  </ul>
+
+  <h3>② 衣架規則</h3>
+  <ul>
+    <li>一般衣架<b>必須移除</b>；但<b>嬰兒服的 mini-hanger 可以保留</b>。</li>
+    <li>配件、內衣、帽子、短褲、襪子、毛衣、泳裝、貼身衣物<b>一律不能</b>用任何衣架出貨。</li>
+  </ul>
+
+  <h3>③ 條碼（FNSKU）</h3>
+  <ul>
+    <li>每一個 SKU（含每個尺寸 / 顏色）都要有<b>專屬的 FNSKU</b>，每件商品外部都要有可掃描條碼。</li>
+    <li>外箱上原有的其他條碼要<b>遮蓋或塗銷</b>，避免誤掃。</li>
+    <li><b>2026/3/31 起：轉售商（reseller）即使有原廠條碼也必須用 Amazon 條碼</b>；品牌擁有者可續用原廠條碼。<br>（你們是自有品牌＋代工，屬品牌擁有者，可用原廠條碼，但建議統一用 Amazon FNSKU 較單純。）</li>
+  </ul>
+
+  <h3>④ 箱規（外箱規格）<span class="pill">FBA / AWD 通用硬規定</span></h3>
+  <p>這是 Amazon dock 收貨的<b>硬上限</b>，超過會直接<b>被拒收</b>。AWD 與 FBA 標準箱規一致。</p>
+
+  <table>
+    <tr><th>項目</th><th>規格</th><th>說明</th></tr>
+    <tr><td>任一邊長</td><td><b>≤ 25 吋（63.5 cm）</b></td><td>超過視為超尺寸，dock 拒收</td></tr>
+    <tr><td>單箱總重</td><td><b>≤ 50 lb（22.67 kg）</b></td><td>超重須加標示，見下方</td></tr>
+    <tr><td>箱型</td><td><b>六面、堅固、完全密封</b></td><td>不收散裝 / 開頂 / 開 front 箱</td></tr>
+    <tr><td>建議箱材</td><td><b>RSC 標準開槽箱、B-flute、ECT-32、爆破強度 200 lb/sq in</b></td><td>Amazon 官方推薦的箱材規格</td></tr>
+    <tr><td>雙層瓦楞</td><td>單箱 <b>&gt; 10 lb</b> 或銳利品須用</td><td>避免運送破箱</td></tr>
+    <tr><td>case-pack</td><td>每箱 <b>≤ 150 件</b></td><td>同箱同 SKU、同狀態；同款各箱數量一致</td></tr>
+  </table>
+
+  <div class="callout c-red">
+    <div class="h">超重箱的強制標示</div>
+    單箱 <b>&gt; 50 lb</b> 必須在箱上貼 <b>「Team Lift」</b>；<b>&gt; 100 lb</b> 必須貼 <b>「Mechanical Lift」</b>。童裝通常很輕，一箱裝到 50 lb 前體積早就爆了，但工廠裝箱時仍要避免「為了省箱硬塞到超重」。
+  </div>
+
+  <div class="callout c-amber">
+    <div class="h">2026/1/1 重大變更 — 包裝貼標一律自負</div>
+    自 <b>2026/1/1 起，Amazon 停止美國店的 prep 與貼標代服務</b>（含經 AWD 進 FBA 的庫存）。賣家必須<b>端到端自負包裝與貼標</b>。在「工廠代工」模式下，這代表 poly bag、窒息警告、FNSKU、箱規這些<b>全部要在工廠端完成</b>，Amazon 不再幫忙補做。
+  </div>
+
+  <h4 style="margin:16px 0 6px;color:var(--navy)">不可使用的箱型</h4>
+  <ul>
+    <li>單品零售盒（point-of-sale）、開頂箱、開 front 箱</li>
+    <li>pallet 級 gaylord 大箱、用繩 / 帶綑綁或外裹的箱、兩箱綑在一起</li>
+    <li>箱內<b>不可放</b>行銷品（價標、傳單、非 Amazon 標籤）</li>
+  </ul>
+
+  <div class="callout c-blue">
+    <div class="h">標籤紙規格（給工廠印 FNSKU 用）</div>
+    黑字白底、非反光、可移除背膠；尺寸 <b>1×2 吋 ～ 2×3 吋</b>；條碼四周留白<b>左右 0.25 吋、上下 0.125 吋</b>。
+  </div>
+
+  <h3 id="pallet">⑤ 棧板（Pallet）規範 <span class="pill">大批量 / LTL 入倉必看</span></h3>
+  <p>當一批貨量大（多走 <b>AWD</b> 或 FBA 的 <b>LTL / FTL 零擔・整車</b>運輸）時，紙箱要先碼放固定到<b>棧板</b>上整體交運。棧板沒做對同樣會在 Amazon dock 被拒收。少量走小包裹（SPD）則免棧板。</p>
+
+  <table>
+    <tr><th>項目</th><th>規格</th><th>說明</th></tr>
+    <tr><td>棧板規格</td><td><b>40 × 48 吋 GMA 標準四向（4-way）木棧板</b></td><td>Amazon 預設標準；須可從四面插叉</td></tr>
+    <tr><td>棧板狀態</td><td><b>結構完好、無斷裂 / 突釘</b></td><td>破損棧板會被拒收</td></tr>
+    <tr><td>含貨總高</td><td><b>≤ 72 吋（183 cm，含棧板本體）</b></td><td>單層棧板上限；double-stack 另有規範</td></tr>
+    <tr><td>含貨總重</td><td><b>單棧板 ≤ 1,500 lb（680 kg）</b></td><td>含棧板自重</td></tr>
+    <tr><td>碼放方式</td><td><b>整齊堆疊、不懸空、不超出棧板邊緣</b></td><td>箱子須在棧板範圍內、四角對齊</td></tr>
+    <tr><td>纏膜固定</td><td><b>透明 stretch wrap 全裹、不蓋住標籤</b></td><td>頂面建議加護角 / 紙板防壓</td></tr>
+    <tr><td>棧板標籤</td><td><b>四面各貼 1 張（共 4 張）Amazon pallet label</b></td><td>含 Shipment ID；貼於上半部清晰可掃</td></tr>
+  </table>
+
+  <div class="callout c-amber">
+    <div class="h">混裝棧板 vs. 單一棧板</div>
+    同一棧板若混多個 SKU，須在後台建立棧板層級的裝箱明細；<b>嬰幼兒服飾體積小、單箱輕</b>，常見一棧板疊多箱混款——務必確保<b>每箱的箱標（FNSKU / Shipment）仍清晰朝外可掃</b>，纏膜不可蓋住箱標與棧板標。
+  </div>
+
+  <div class="callout c-red">
+    <div class="h">棧板出貨常見拒收原因</div>
+    棧板破損 / 非 40×48 規格・含貨超高（&gt;72 吋）或超重・箱子懸空或爆出邊緣・纏膜鬆動倒塌・<b>四面棧板標籤缺漏或被纏膜遮住</b>・未預約 dock 卸貨時段（LTL/FTL 需 carrier appointment）。
+  </div>
+
+  <!-- 4 -->
+  <h2 id="compliance"><span class="n">4</span>兒童服飾專屬合規（上架前必做）</h2>
+  <div class="callout c-red">
+    <div class="h">這一步在「出貨」之前就要完成</div>
+    童裝在美國同時受 <b>Amazon 分類審核</b>與<b>兒童商品安全法規（CPSIA）</b>規範。沒過審核 / 沒備齊文件，貨進了倉也<b>不能賣</b>，甚至會被下架。
+  </div>
+
+  <h3>① Clothing &amp; Accessories 屬「須審核」分類</h3>
+  <ul>
+    <li>「服飾與配件」是<b>受限分類</b>，要先在 <b>Catalog → Add Products → Apply to sell</b> 申請。</li>
+    <li>標準文件：<b>180 天內的採購發票</b>、清晰的各角度商品照、（如適用）品牌授權書與安全認證。</li>
+    <li>審核 SLA <b>2–7 個工作天</b>。在 Add-Products 看狀態：「Sell this product」= 免審；「Apply to sell」= 須申請；「Not Available」= 不可上架。</li>
+  </ul>
+
+  <h3>② CPSIA — 兒童商品安全與標示</h3>
+  <ul>
+    <li>童裝屬「children's products」，受 <b>CPSIA</b> 規範，相關義務包含<b>兒童商品標示 / tracking label</b>、必要時的<b>窒息危險警告（Choking Hazard）</b>。</li>
+    <li>賣家須符合<b>所有適用法規與 Amazon 政策</b>——各條政策獨立適用。請依 Seller Central「Category, product, and listing restrictions」逐項確認。</li>
+  </ul>
+
+  <div class="callout c-amber">
+    <div class="h">工廠注意事項</div>
+    抽繩（drawstring）、小鈕扣 / 小裝飾（吞食風險）、布料燃燒性（16 CFR 1610 一般紡織品標準）等，在美國嬰幼兒服飾有額外安全標準。請在<b>下單階段</b>就把這些要求寫進代工規格，並要求工廠提供對應的<b>安全認證 / 測試報告</b>。
+  </div>
+
+  <div class="callout c-red">
+    <div class="h">本批是「居家服 Loungewear」，不是「睡衣 Sleepwear」</div>
+    這很重要：美國對<b>兒童睡衣（Children's Sleepwear，9 個月–14 碼）</b>有最嚴格的阻燃要求（16 CFR 1615/1616，須阻燃處理或貼身合身）。本批 Cool Milktex 居家服<b>按「居家服 / play clothes」銷售即不適用該睡衣阻燃標準</b>，只需符合一般紡織品燃燒性（16 CFR 1610）。<b>因此 listing 標題與分類務必標為 loungewear / playwear，切勿標成 pajamas / sleepwear</b>，否則會被歸入睡衣監管，反而需要通過更嚴的阻燃測試。
+  </div>
+
+  <!-- 5 -->
+  <h2 id="peak"><span class="n">5</span>FBA 旺季入倉 6 大黃金法則</h2>
+  <p>下列六大法則整理自 <b>Amazon 官方旺季入倉指南</b>，是大促（旺季）期間貨件能否被順利接收的關鍵。其中法則 3（預處理）對應第 3 節的包裝貼標，這裡補充裝箱、棧板堆疊、箱內物品資訊與承運追蹤等實務細節。</p>
+
+  <h3>法則 3：做好商品預處理（三步走）</h3>
+  <p>商品「實名」（建立貨件）後上路前，須完成預處理以確保 FBA 物流中心能順利收貨入庫，分三步：</p>
+  <div class="two">
+    <div>
+      <h3>第一步 · 商品包裝</h3>
+      <ul>
+        <li><b>成套不拆分</b>：FBA 不負責組裝，套裝產品不能分離。</li>
+        <li><b>密閉與強度</b>：粉末、液體、絨毛、易碎品需加強。</li>
+        <li><b>安全性</b>：塑膠袋防窒息、鋒利物、電池、高貨值品。</li>
+        <li><b>貼標</b>：亞馬遜條碼、重物標、安全警示標、混裝標。</li>
+        <li><b>禁行銷材料</b>：不接受預定價標、宣傳冊、商品價標等。</li>
+        <li><b>紡織品</b>：需密封塑膠袋並有<b>窒息警告標籤</b>（對應本批居家服）。</li>
+      </ul>
+    </div>
+    <div>
+      <h3>第二步 · 商品裝箱（棧板堆疊）</h3>
+      <p>FBA 接受<b>雙層棧板</b>，前提是能安全裝卸、運輸不致殘損。雙層堆疊指南：</p>
+      <ul>
+        <li>兩棧板堆疊總高 <b>≤100 吋（254 cm）</b>，每棧板 ≤50 吋（127 cm）。</li>
+        <li>棧板頂部與貨櫃頂至少留 <b>6 吋（15.24 cm）</b>供叉車作業。</li>
+        <li>箱子<b>均勻齊平、不露出棧板邊緣</b>；以旋轉層交錯堆疊求穩固。</li>
+        <li><b>重箱放底層</b>，防壓壞輕箱；重量與位置<b>居中</b>防傾倒。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="callout c-amber">
+    <div class="h">何時必須打棧板（打托）</div>
+    紙箱<b>任一邊 &gt; 63.5 cm</b> 就必須放到棧板上（美國站棧板 <b>1 m × 1.25 m</b>；英國站 1.2 m × 1 m；歐洲其他站 1.2 m × 0.8 m）。本批居家服箱子通常不會超過，但若集中大箱包裝就要留意。
+  </div>
+
+  <h4 style="margin:16px 0 6px;color:var(--navy)">第三步 · 正確貼標（與第 3 節呼應）</h4>
+  <ul>
+    <li>每件外包裝須有<b>單獨、清晰的條碼</b>；亞馬遜條碼（FNSKU，X00 開頭）四周留白<b>左右 0.25 吋、上下 0.125 吋</b>，留白不足會掃不出。</li>
+    <li>常見錯誤：<b>缺標籤、貼錯標、無法掃描（髒汙/模糊/貼在邊角或接縫/被膠帶反覆覆蓋）、預處理錯誤</b>。</li>
+    <li>標籤須貼在<b>箱子醒目平整處，避開接縫與邊緣</b>。</li>
+  </ul>
+
+  <h3>法則 4：提供準確的箱內物品資訊（裝箱單）</h3>
+  <p>透過<b>「發送至亞馬遜」（Send to Amazon）</b>等流程上傳每箱的箱內物品、重量與尺寸，讓亞馬遜提前規劃收貨、加快入倉。<b>不提供準確箱內資訊，亞馬遜會手動處理，產生額外人工處理費並延遲上架</b>（旺季延遲更明顯）。</p>
+
+  <h3>法則 5：規範化貨件，安全運輸</h3>
+  <ul>
+    <li><b>依貨件尺寸採取對應的固定集裝方式</b>（小包裹 / 棧板 / 整車），未按要求裝運會被拒收，大幅增加物流成本與溝通時間。</li>
+    <li>選擇<b>可靠的頭程物流承運方</b>，確保運輸配送安全高效。</li>
+  </ul>
+
+  <h3>法則 6：及時填寫承運方名稱與追蹤資訊</h3>
+  <ul>
+    <li>自 2021/10/1 起，<b>美國站賣家必須為 FBA 貨件填寫承運方名稱與追蹤資訊</b>，缺失會計入「追蹤資訊瑕疵率」。</li>
+    <li>包裹貨件：<b>每個箱子提供追蹤編碼</b>；汽運零擔（棧板）與整車（FTL）：<b>每個貨件提供貨運累進編號（PRO）</b>。</li>
+    <li>使用 <b>Amazon 合作承運方計畫（PCP）</b>或亞馬遜跨境配送服務者<b>免填</b>，系統自動產生追蹤資訊。</li>
+    <li>請確保<b>追蹤編碼與每個箱上的 Amazon 配送箱號標籤一一對應</b>。</li>
+  </ul>
+
+  <!-- 6 -->
+  <h2 id="flow"><span class="n">6</span>整體出貨流程與分工</h2>
+  <p>一筆貨件會經過下列六個階段。其中<b>標示「工廠」的步驟由工廠完成</b>，標示「品牌」的步驟由我們在 Amazon 後台（Send to Amazon）操作。請特別確認自己負責的環節。</p>
+  <ol class="steps">
+    <li><b>規劃（品牌）</b>：由我們決定這批走 AWD 還是直接 FBA，並提供對應的箱數 / 數量需求給工廠。</li>
+    <li><b>建立貨件（品牌）</b>：我們在後台產生貨件計畫，並把<b>箱標、FNSKU 標籤檔</b>提供給工廠列印。</li>
+    <li><b>包裝與貼標（工廠）</b>：依第 3 節標準完成 poly bag、窒息警告、每件 FNSKU 條碼、裝箱與箱標——<b>這是工廠的主要工作</b>。</li>
+    <li><b>交運（工廠 / 品牌）</b>：依約定，由工廠或我們安排承運商提貨出貨。</li>
+    <li><b>入倉（Amazon）</b>：貨抵達 Amazon 倉，包裝 / 貼標不合格會在此被拒收或產生整理費。</li>
+    <li><b>對帳（品牌）</b>：我們在後台核對收貨數量。為利對帳，請工廠確保<b>實際裝箱數量與箱單一致</b>。</li>
+  </ol>
+
+  <div class="callout c-blue">
+    <div class="h">工廠真正負責的是第 3 步</div>
+    建立貨件、選承運、對帳都在品牌這端。<b>工廠的關鍵交付就是「包裝 + 貼標 + 裝箱」完全符合規格</b>——做對這一步，整批貨才不會在 Amazon dock 被退。下一節是可直接列印的檢查清單。
+  </div>
+
+  <!-- 7 -->
+  <h2 id="factory"><span class="n">7</span>出貨前檢查清單</h2>
+  <p>請在<b>每批量產出貨前</b>逐項確認並打勾。任一項不符都可能導致整批貨在 Amazon 倉被拒收或產生額外費用。</p>
+  <ul class="chk">
+    <li>每件居家服裝入<b>透明密封 poly bag</b>，開口 ≥5 吋者印 / 貼<b>窒息警告</b></li>
+    <li>每件貼上<b>可從袋外掃描的 FNSKU 條碼</b>（X00 開頭，四周留白足夠）；遮蓋外箱上其他條碼</li>
+    <li>一般衣架移除（<b>嬰兒服 mini-hanger 可留</b>）</li>
+    <li>提供<b>兒童商品安全 / CPSIA 測試報告與認證</b>（抽繩、小物吞食、16 CFR 1610 燃燒性等）</li>
+    <li>居家服若有 <b>tracking label / 安全標示</b>，依規格車縫 / 標印；listing <b>標為 loungewear，勿標 sleepwear</b></li>
+    <li>外箱<b>每邊 ≤25 吋（63.5 cm）、單箱 ≤50 lb（22.5 kg）</b>；六面堅固密封、RSC + ECT-32；&gt;10 lb 用雙層瓦楞；同箱同 SKU、同款各箱數量一致、每箱 ≤150 件</li>
+    <li>美國站超重標：<b>&gt;22.5 kg 貼 Team Lift</b>、<b>&gt;45 kg 貼 Mechanical Lift</b></li>
+    <li>（大批量 / LTL 才需要）<b>40×48 吋標準棧板</b>、含貨 <b>≤72 吋高・≤1,500 lb</b>、纏膜固定、<b>四面各貼 1 張棧板標籤</b>且不被纏膜遮住；雙層棧板總高 ≤100 吋、頂部留 6 吋、重箱在底</li>
+    <li>箱內<b>不放</b>價標、傳單等行銷品；<b>不用扎帶 / 訂書針</b>綑綁</li>
+    <li>打包後<b>輕晃箱子</b>，內容物不移動才算合格</li>
+    <li>提供<b>準確的箱內物品資訊 + 箱重 / 尺寸</b>給品牌上傳（避免人工處理費與延遲）</li>
+    <li>提供<b>承運方名稱與追蹤編碼</b>給品牌（每箱追蹤碼須對應箱號標籤）</li>
+    <li>隨批提供<b>測試報告 / 安全認證</b>給品牌（分類審核與合規存檔用）</li>
+  </ul>
+
+  <!-- 8 -->
+  <h2 id="links"><span class="n">8</span>Seller Central Help Page 連結</h2>
+  <p>下表為本指引引用的 Amazon 官方連結。<span class="lbl lbl-pub">🌐 公開</span> 任何人可直接開；<span class="lbl lbl-log">🔒 需登入</span> 標示者需登入 Seller Central 才看得到內容。</p>
+  <table>
+    <tr><th>主題</th><th>連結</th><th>存取</th></tr>
+    <tr><td>FBA 旺季入倉 6 大黃金法則（第 5 節來源）</td>
+        <td><a href="https://m.media-amazon.com/images/G/28/TWGS/SU/Logistics_Promotion_Playbook_TW.pdf" target="_blank" rel="noopener">TWGS Logistics Promotion Playbook（PDF）↗</a></td>
+        <td><span class="lbl lbl-pub">🌐 公開</span></td></tr>
+    <tr><td>FBA 總覽（運作方式、入門）</td>
+        <td><a href="https://sell.amazon.com/fulfillment-by-amazon" target="_blank" rel="noopener">sell.amazon.com — Fulfillment by Amazon ↗</a></td>
+        <td><span class="lbl lbl-pub">🌐 公開</span></td></tr>
+    <tr><td>AWD 總覽（低成本大量倉儲）</td>
+        <td><a href="https://sell.amazon.com/programs/warehousing" target="_blank" rel="noopener">sell.amazon.com — Warehousing &amp; Distribution ↗</a></td>
+        <td><span class="lbl lbl-pub">🌐 公開</span></td></tr>
+    <tr><td>商品包裝需求（poly bag 窒息警告、衣架、條碼）</td>
+        <td><a href="https://sellercentral.amazon.com/help/hub/reference/external/G200141500" target="_blank" rel="noopener">Product packaging requirements ↗</a></td>
+        <td><span class="lbl lbl-log">🔒 需登入</span></td></tr>
+    <tr><td>商品準備需求（bagging / 包裝標準）</td>
+        <td><a href="https://sellercentral.amazon.com/help/hub/reference/external/G201021850" target="_blank" rel="noopener">FBA product prep requirements ↗</a></td>
+        <td><span class="lbl lbl-log">🔒 需登入</span></td></tr>
+    <tr><td>FBA 條碼與標籤規格</td>
+        <td><a href="https://sellercentral.amazon.com/help/hub/reference/external/G200178470" target="_blank" rel="noopener">FBA labeling requirements ↗</a></td>
+        <td><span class="lbl lbl-log">🔒 需登入</span></td></tr>
+    <tr><td>AWD 出貨 / 箱規（≤25 吋・≤50 lb・箱材・自負貼標）</td>
+        <td><a href="https://sellercentral.amazon.com/help/hub/reference/external/GVEPW8A7PZ3YGPJE" target="_blank" rel="noopener">AWD shipping requirements ↗</a></td>
+        <td><span class="lbl lbl-log">🔒 需登入</span></td></tr>
+    <tr><td>分類 / 商品 / 上架限制（含 CPSIA 索引）</td>
+        <td><a href="https://sellercentral.amazon.com/help/hub/reference/external/G200301050" target="_blank" rel="noopener">Category, product &amp; listing restrictions ↗</a></td>
+        <td><span class="lbl lbl-log">🔒 需登入</span></td></tr>
+    <tr><td>須審核分類（Clothing &amp; Accessories）</td>
+        <td><a href="https://sellercentral.amazon.com/help/hub/reference/external/G200333160" target="_blank" rel="noopener">Categories &amp; products that require approval ↗</a></td>
+        <td><span class="lbl lbl-log">🔒 需登入</span></td></tr>
+    <tr><td>建立尺寸表（童裝必備）</td>
+        <td><a href="https://sellercentral.amazon.com/help/hub/reference/external/G201842330" target="_blank" rel="noopener">Create a Size Chart for Your Products ↗</a></td>
+        <td><span class="lbl lbl-log">🔒 需登入</span></td></tr>
+  </table>
+  <p class="cap">🔒 連結用 Amazon 官方對外分享格式 <code>sellercentral.amazon.com/help/hub/reference/external/&lt;GUID&gt;</code>，但內容仍需登入 Seller Central 顯示。整理自 2026-05 內部 wiki 快照；連結失效時，可在 Seller Central → Help 以主題名稱搜尋。</p>
+
+</main>
+
+<footer>
+  <b>新賣家出貨指引 — 兒童衣物 US FBA / AWD</b><br>
+  整理自 Amazon Seller Central 官方 Help Pages｜輔助插圖由 Amazon Nova Canvas 生成<br>
+  本文件為內部作業參考，非法律或合規意見；實際合規請依美國 CPSIA 及 Amazon 最新政策確認。
+</footer>
+
+</div>
+</body>
+</html>

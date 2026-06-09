@@ -1,0 +1,4 @@
+playbook.pdf
+*.pdf
+Screenshot*.jpg
+.DS_Store
